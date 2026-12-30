@@ -13,6 +13,25 @@ flowchart LR
 
 This is a generic educational workflow, not a disclosure of the underlying private model or its architecture.
 
+## Selected research methodology
+
+The original academic project presentation describes an exploratory comparison of established machine-learning approaches for historical startup outcomes. The following describes research methods, not proprietary implementation details or independently reproduced performance.
+
+| Technique | Research purpose |
+|---|---|
+| Logistic regression | Interpretable classification baseline |
+| Random forest | Nonlinear ensemble comparison |
+| Support vector machine (SVM) | Margin-based classification |
+| K-nearest neighbours (KNN) | Similarity-based baseline |
+| SHAP explainability | Interpret model outputs and investigate feature contributions |
+| Survival analysis | Explore time-to-outcome patterns using Kaplan–Meier and Cox proportional hazards techniques |
+
+## Research interpretation and evaluation
+
+The historical binary classification task examines acquisition versus closure. Acquisition is not necessarily a profitable investment exit or evidence of positive returns. Other outcome statuses and censored observations require appropriate treatment.
+
+Reliable forward-looking evaluation requires avoiding post-outcome information and other data leakage, fitting preprocessing exclusively on training data, and evaluating unseen periods and populations. Numerical model-performance claims are withheld pending reconciliation of differing accuracy summaries in the original project presentation and reproduction of the evaluation. Neither investment performance nor readiness for deployment is asserted.
+
 ## Runnable educational example
 
 ```bash
@@ -26,7 +45,7 @@ Python 3.10+; no external packages required.
 
 ## Disclosure boundary
 
-The original notebooks, data, implementation, model artifacts, feature design, scoring rules, actual results and commercial product strategy are not included. No production performance or deployment is claimed.
+The original notebooks, data, implementation, model artifacts, feature design, scoring rules, numerical model-performance results and commercial product strategy are not included. No production performance or deployment is claimed.
 
 Project direction and finance problem framing by FuturisticAGI; public educational example and documentation developed with AI assistance.
 
